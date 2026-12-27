@@ -6,7 +6,16 @@
     <description>Recent content on Sulthan Abiyyu</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 20 Jul 2024 17:06:01 +0700</lastBuildDate><atom:link href="https://sulthanabiyyu.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 27 Dec 2026 08:00:00 +0700</lastBuildDate><atom:link href="https://sulthanabiyyu.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>sanguine: A Faster scikit-learn, Rewritten in Blood</title>
+      <link>https://sulthanabiyyu.github.io/blog/scikit-learn-rewrite-in-blood/</link>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0700</pubDate>
+      
+      <guid>https://sulthanabiyyu.github.io/blog/scikit-learn-rewrite-in-blood/</guid>
+      <description>sanguine is a native rewrite of scikit-learn in Blood. It runs 4.7x faster at the median across 536 benchmarks, and its results are checked against scikit-learn&amp;#39;s.</description>
+    </item>
+    
     <item>
       <title>Rangkuman UAS Pengolahan Citra Digital</title>
       <link>https://sulthanabiyyu.github.io/blog/uas-pcd/</link>
