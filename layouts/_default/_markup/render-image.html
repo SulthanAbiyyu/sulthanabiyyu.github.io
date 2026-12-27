@@ -1,1 +1,12 @@
-<img loading="lazy" src="{{ .Destination | safeURL }}" alt="{{ .Text }}" {{ with .Title}} title="{{ . }}" {{ end }} />
+{{- /* An SVG with a "-dark.svg" file next to it gets both versions. The CSS shows the one for the current theme. */ -}}
+{{- $src := .Destination -}}
+{{- $dark := "" -}}
+{{- $path := (urls.Parse $src).Path -}}
+{{- if and (hasPrefix $src "/") (strings.HasSuffix $path ".svg") -}}
+  {{- $darkPath := replaceRE `\.svg$` "-dark.svg" $path -}}
+  {{- if fileExists (printf "static%s" $darkPath) -}}
+    {{- $dark = replace $src $path $darkPath -}}
+  {{- end -}}
+{{- end -}}
+<img loading="lazy" src="{{ $src | safeURL }}" alt="{{ .Text }}" {{ with .Title}} title="{{ . }}" {{ end }}{{ if $dark }} class="only-light"{{ end }} />
+{{- if $dark }}<img loading="lazy" src="{{ $dark | safeURL }}" alt="{{ .Text }}" {{ with .Title}} title="{{ . }}" {{ end }} class="only-dark" />{{ end }}
