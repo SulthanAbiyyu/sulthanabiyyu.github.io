@@ -631,6 +631,15 @@ button#theme-toggle:hover {
     border-radius: 3px;
 }
 
+.post-content img.only-dark,
+.dark .post-content img.only-light {
+    display: none;
+}
+
+.dark .post-content img.only-dark {
+    display: block;
+}
+
 .post-content figure figcaption,
 .post-content figure figcaption a {
     color: var(--secondary);
